@@ -1,0 +1,16 @@
+# 个人照片与运行数据（禁止入库）
+app/.trash/
+app/cache.db
+app/settings.json
+tests/*.db
+*.db
+*.db-journal
+
+# 离线安装包（144MB，直接用 requirements.txt 重装）
+wheels/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
